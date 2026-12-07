@@ -1,0 +1,68 @@
+{
+  "name": "meetstream-ai",
+  "description": "MeetStream for coding agents: meeting bots, recordings, live and post-call transcripts, and voice agents for Zoom, Google Meet and Microsoft Teams.",
+  "owner": {
+    "name": "MeetStream",
+    "email": "hello@meetstream.ai",
+    "url": "https://meetstream.ai"
+  },
+  "plugins": [
+    {
+      "name": "meetstream",
+      "description": "Send a bot into any Zoom, Google Meet or Microsoft Teams call from your agent. Get the recording, speaker-labelled transcripts live or after the call, chat and participants, and run voice agents that listen and speak in the meeting. Sign in once in the browser, no API keys to copy.",
+      "author": {
+        "name": "MeetStream",
+        "email": "hello@meetstream.ai",
+        "url": "https://meetstream.ai"
+      },
+      "source": "./",
+      "homepage": "https://meetstream.ai",
+      "category": "developer-tools",
+      "tags": [
+        "meeting-bot",
+        "transcription",
+        "voice-agent",
+        "zoom",
+        "google-meet",
+        "microsoft-teams"
+      ],
+      "keywords": [
+        "meeting-intelligence",
+        "ai-notetaker",
+        "ai-meeting-assistant",
+        "ai-sales-coach",
+        "ai-meeting-summarizer",
+        "ai-meeting-agent",
+        "ai-call-coaching",
+        "conversation-intelligence",
+        "meeting-transcription",
+        "real-time-transcription",
+        "live-transcription",
+        "speaker-diarization",
+        "meeting-recorder",
+        "meeting-bot",
+        "meeting-bot-api",
+        "meeting-bot-sdk",
+        "live-captions",
+        "meeting-recap",
+        "meeting-action-items",
+        "sales-call-analyzer",
+        "google-calendar-integration",
+        "google-calendar-bot",
+        "calendar-automation",
+        "calendar-notetaker",
+        "scheduled-meeting-bot",
+        "recurring-meeting-bot",
+        "oauth",
+        "zoom",
+        "google-meet",
+        "microsoft-teams",
+        "webhook",
+        "deepgram",
+        "assemblyai",
+        "sarvam",
+        "meetstream"
+      ]
+    }
+  ]
+}

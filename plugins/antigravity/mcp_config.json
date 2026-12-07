@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "meetstream": {
+      "serverUrl": "https://mcp.meetstream.ai/mcp"
+    },
+    "meetstream-docs": {
+      "serverUrl": "https://docs.meetstream.ai/_mcp/server"
+    }
+  }
+}

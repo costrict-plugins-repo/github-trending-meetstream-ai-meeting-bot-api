@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "meetstream",
+  "displayName": "MeetStream",
+  "version": "3.5.3",
+  "description": "Send a bot into any Zoom, Google Meet or Microsoft Teams call from your agent. Get the recording, speaker-labelled transcripts live or after the call, chat and participants, and run voice agents that listen and speak in the meeting. Sign in once in the browser, no API keys to copy.",
+  "author": {
+    "name": "MeetStream",
+    "email": "hello@meetstream.ai"
+  },
+  "homepage": "https://docs.meetstream.ai",
+  "repository": "https://github.com/meetstream-ai/meetstream-plugin",
+  "license": "MIT",
+  "keywords": [
+    "meetstream",
+    "meeting-bot",
+    "meeting-bot-api",
+    "zoom",
+    "google-meet",
+    "microsoft-teams",
+    "transcription",
+    "real-time-transcription",
+    "speaker-diarization",
+    "ai-notetaker",
+    "meeting-summary",
+    "meeting-recording",
+    "per-participant-audio",
+    "voice-agent",
+    "mia",
+    "conversational-ai",
+    "speech-to-speech",
+    "wake-word",
+    "calendar-automation",
+    "webhooks",
+    "websockets",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills",
+  "agents": "./agents",
+  "mcpServers": "./mcp.json"
+}
